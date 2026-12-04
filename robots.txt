@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# GitHub Pages project site: sitemap for the /widget/ project
+Sitemap: https://maxregan1010-gif.github.io/widget/sitemap.xml

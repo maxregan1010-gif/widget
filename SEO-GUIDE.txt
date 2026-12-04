@@ -1,0 +1,43 @@
+راهنمای فعال‌سازی SEO برای ویجت‌بار
+====================================
+
+نشانی نهایی سایت:
+https://maxregan1010-gif.github.io/widget/
+
+تنظیمات SEO داخل پروژه:
+- عنوان فارسی و توضیح متای صفحه
+- canonical به نشانی نهایی سایت
+- robots و googlebot meta برای اجازه خزش و ایندکس
+- Open Graph و Twitter Card با نشانی کامل تصویر اشتراک‌گذاری
+- آیکون سایت، manifest و تصویر اشتراک‌گذاری 1200×630
+- داده ساختاریافته JSON-LD از نوع WebApplication همراه با URL واقعی
+- فایل sitemap.xml با URL نهایی پروژه
+- فایل robots.txt همراه با نشانی sitemap پروژه
+
+انتشار روی GitHub Pages:
+1) محتویات پوشه widget-bar را در ریشه شاخه‌ای که GitHub Pages از آن منتشر می‌کند قرار دهید؛ فایل index.html باید در مسیر /widget/ در دسترس باشد.
+2) پس از انتشار، این نشانی را در مرورگر بررسی کنید:
+   https://maxregan1010-gif.github.io/widget/
+3) تصویر اشتراک‌گذاری باید در این نشانی باز شود:
+   https://maxregan1010-gif.github.io/widget/assets/og-widgetbar.png
+
+ثبت در Google Search Console:
+1) وارد https://search.google.com/search-console شوید.
+2) یک URL-prefix property با این نشانی اضافه کنید:
+   https://maxregan1010-gif.github.io/widget/
+3) مالکیت را با یکی از روش‌های پیشنهادی خود Search Console تأیید کنید. کد تأیید به حساب گوگل شما اختصاصی است و عمداً در فایل‌ها جعل نشده است.
+4) در بخش Sitemaps این نشانی را ارسال کنید:
+   https://maxregan1010-gif.github.io/widget/sitemap.xml
+5) با URL Inspection نشانی صفحه اصلی را بررسی و در صورت امکان Request indexing را انتخاب کنید.
+
+نکته مهم درباره robots.txt و GitHub Pages پروژه‌ای:
+فایل robots.txt این پروژه در مسیر /widget/robots.txt منتشر می‌شود. طبق ساختار استاندارد robots.txt، خزنده‌ها فایل اصلی هر میزبان را از مسیر ریشه میزبان یعنی https://maxregan1010-gif.github.io/robots.txt می‌خوانند، نه از پوشه پروژه. اگر در ریشه حساب GitHub Pages یک سایت کاربری جداگانه دارید و می‌خواهید robots.txt میزبان را مدیریت کنید، باید قانون‌ها و خط Sitemap زیر را در فایل robots.txt همان مخزن ریشه نیز قرار دهید:
+
+User-agent: *
+Allow: /
+Sitemap: https://maxregan1010-gif.github.io/widget/sitemap.xml
+
+اگر به مخزن ریشه دسترسی ندارید، همچنان می‌توانید sitemap مربوط به /widget/ را مستقیماً از Search Console ارسال کنید؛ وجود robots.txt داخل پروژه به‌تنهایی جای robots.txt ریشه میزبان را نمی‌گیرد.
+
+نکته درباره ایندکس:
+این تنظیمات صفحه را برای خزش و ایندکس آماده می‌کنند، اما حضور یا رتبه مشخص در نتایج گوگل را تضمین نمی‌کنند. گوگل ممکن است عنوان یا توضیح نتیجه را بر اساس جست‌وجو بازنویسی کند.

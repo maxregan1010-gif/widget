@@ -1,0 +1,20 @@
+{
+  "name": "ویجت‌بار | داشبورد آنلاین",
+  "short_name": "ویجت‌بار",
+  "description": "داشبورد آنلاین ابزارهای روزمره؛ ساعت جهانی، آب‌وهوا، تقویم، قیمت‌ها و ابزارهای کاربردی.",
+  "lang": "fa-IR",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#d6f5f7",
+  "theme_color": "#28b5d1",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
