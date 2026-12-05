@@ -573,7 +573,7 @@ const PET_FRAMES = {
   walk: ['walk-01.png','walk-02.png','walk-03.png','walk-04.png','walk-05.png','walk-06.png','walk-07.png','walk-08.png'],
   run: ['run-01.png','run-02.png','run-03.png','run-04.png','run-05.png','run-06.png','run-07.png','run-08.png'],
   jump: ['jump-01.png','jump-02.png','jump-03.png','jump-04.png'],
-  sit: ['frame-07.png'], sleep: ['frame-12.png'], eat: ['run-02.png','run-04.png','run-06.png','run-08.png']
+  sit: ['frame-07.png'], sleep: ['frame-12.png'], eat: ['frame-04.png','frame-07.png']
 };
 let petFrameRaf = 0;
 let petFrameIndex = 0;
@@ -770,9 +770,9 @@ function schedulePetWander(delay = 1200) {
       if (!arrived || petBusy) return;
       const poses = [
         {pose:'idle', label:'در حال تماشا', message:`${petName()} اطراف را نگاه می‌کند.`, delay:2600 + Math.random() * 2200},
-        {pose:'sit', label:'نشسته و آرام', message:`${petName()} با آرامش نشسته است.`, delay:7000 + Math.random() * 5000},
+        {pose:'sit', label:'نشسته و آرام', message:`${petName()} با آرامش نشسته است.`, delay:5000 + Math.random() * 5000},
         {pose:'jump', label:'در حال بازی', message:`${petName()} از خوشحالی می‌پرد!`, delay:1700 + Math.random() * 900},
-        {pose:'sleep', label:'چرت کوتاه', message:`${petName()} کمی خوابش برده…`, delay:11000 + Math.random() * 7000},
+        {pose:'sleep', label:'چرت کوتاه', message:`${petName()} کمی خوابش برده…`, delay:15000 + Math.random() * 15000},
         {pose:'idle', label:'کنجکاو', message:`${petName()} منتظر بازی است.`, delay:2800 + Math.random() * 2000}
       ];
       const pose = poses[Math.floor(Math.random() * poses.length)];
