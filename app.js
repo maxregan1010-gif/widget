@@ -589,7 +589,7 @@ const PET_FRAME_MS = {
   walk: 165,
   run: 80,
   jump: 150,
-  eat: 200
+  eat: 235
 };
 
 // Put every decoded frame in the DOM once. Switching visibility between these
