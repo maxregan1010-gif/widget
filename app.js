@@ -583,9 +583,14 @@ let petFramePose = 'idle';
 let petFramesReady = false;
 let petFramesReadyPromise = null;
 const petFrameCache = new Map();
-// Durations are per displayed frame. Fast enough to show a clear gait cycle,
-// while keeping every sprite pose visible instead of skipping frames.
-const PET_FRAME_MS = { walk: 62, run: 48, jump: 68, eat: 115 };
+// Durations are per displayed frame.
+// Higher values mean slower animation.
+const PET_FRAME_MS = {
+  walk: 115,
+  run: 100,
+  jump: 115,
+  eat: 140
+};
 
 // Put every decoded frame in the DOM once. Switching visibility between these
 // already-decoded image elements avoids network/decode stalls during animation.
