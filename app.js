@@ -588,7 +588,7 @@ const petFrameCache = new Map();
 const PET_FRAME_MS = {
   walk: 165,
   run: 80,
-  jump: 150,
+  jump: 180,
   eat: 170
 };
 
