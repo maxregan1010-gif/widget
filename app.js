@@ -587,7 +587,7 @@ const petFrameCache = new Map();
 // Higher values mean slower animation.
 const PET_FRAME_MS = {
   walk: 165,
-  run: 95,
+  run: 75,
   jump: 150,
   eat: 100
 };
