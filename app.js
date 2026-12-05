@@ -573,7 +573,7 @@ const PET_FRAMES = {
   walk: ['walk-01.png','walk-02.png','walk-03.png','walk-04.png','walk-05.png','walk-06.png','walk-07.png','walk-08.png'],
   run: ['run-01.png','run-02.png','run-03.png','run-04.png','run-05.png','run-06.png','run-07.png','run-08.png'],
   jump: ['jump-01.png','jump-02.png','jump-03.png','jump-04.png'],
-  sit: ['frame-07.png'], sleep: ['frame-12.png'], eat: ['frame-04.png','frame-07.png']
+  sit: ['frame-07.png'], sleep: ['frame-12.png'], eat: ['frame-07.png','frame-04.png','frame-07.png']
 };
 let petFrameRaf = 0;
 let petFrameIndex = 0;
@@ -589,7 +589,7 @@ const PET_FRAME_MS = {
   walk: 165,
   run: 80,
   jump: 150,
-  eat: 1
+  eat: 200
 };
 
 // Put every decoded frame in the DOM once. Switching visibility between these
@@ -662,16 +662,16 @@ function animatePetFrames(pose) {
     let changed = false;
     while (petFrameAccumulator >= frameDuration) {
       petFrameAccumulator -= frameDuration;
-      if (pose === 'jump') {
-        if (petFrameIndex < frames.length - 1) petFrameIndex++;
-      } else {
-        petFrameIndex = (petFrameIndex + 1) % frames.length;
-      }
+    if (pose === 'jump' || pose === 'eat') {
+      if (petFrameIndex < frames.length - 1) petFrameIndex++;
+    } else {
+      petFrameIndex = (petFrameIndex + 1) % frames.length;
+    }
       changed = true;
       if (pose === 'jump' && petFrameIndex === frames.length - 1) break;
     }
     if (changed) showPetFrame(pose);
-    if (pose !== 'jump' || petFrameIndex < frames.length - 1) {
+    if ((pose !== 'jump' && pose !== 'eat') || petFrameIndex < frames.length - 1) {
       petFrameRaf = requestAnimationFrame(tick);
     } else {
       petFrameRaf = 0;
